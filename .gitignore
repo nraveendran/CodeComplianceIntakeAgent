@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+.gradle-test/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Compiled Java output
+bin/
+out/
+*.class
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-*.local.properties
+
+# IDEs and editors
+.idea/
+*.iml
+*.iws
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS files
+.DS_Store
+Thumbs.db
